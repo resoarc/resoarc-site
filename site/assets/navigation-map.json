@@ -11,6 +11,11 @@
       "parent": "/",
       "visible": true
     },
+    "/constellation/": {
+      "title": "ResoArc CONSTELLATION",
+      "parent": "/",
+      "visible": false
+    },
     "/education/circuit/": {
       "title": "電子回路",
       "parent": "/education/",

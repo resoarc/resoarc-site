@@ -260,6 +260,7 @@ function recordPrivacySafeActivity(request, response, env, ctx) {
   if (!env.RESOARC_ACTIVITY || typeof env.RESOARC_ACTIVITY.writeDataPoint !== "function") return;
   if (!ctx || typeof ctx.waitUntil !== "function") return;
   const url = new URL(request.url);
+  if (url.pathname === "/constellation" || url.pathname.startsWith("/constellation/")) return;
   const isDownload = /^\/downloads\/[a-z0-9._-]+\.zip$/i.test(url.pathname);
   const contentType = response.headers.get("Content-Type") || "";
   const isPage = /text\/html/i.test(contentType) && (url.pathname === "/" || /^\/[a-z0-9/_-]*\/?$/i.test(url.pathname));

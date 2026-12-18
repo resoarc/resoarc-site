@@ -1,0 +1,23 @@
+{
+  "reviewScope": "Exact generated MP4 asset, container structure and digest only; legal rights are not independently certified.",
+  "assets": [
+    {
+      "path": "site/constellation/kling-trial-v1.mp4",
+      "type": "mp4",
+      "size": 4071627,
+      "sha256": "9f97cdcf7459b319a0ae5a706b32dbfb9f0ab007e8401540062053ee954bc6f7",
+      "topLevelBoxes": [
+        "ftyp",
+        "uuid",
+        "moov",
+        "free",
+        "mdat"
+      ],
+      "source": "ResoArc first business-card Kling 4.5 preview generated with fal; 2026-12-16; reused without another generation request",
+      "reuseLicenseExpressions": [
+        "LicenseRef-ResoArc-Brand-Art"
+      ],
+      "legalApprovalNotInferred": true
+    }
+  ]
+}

@@ -1241,3 +1241,9 @@ path = [
 precedence = "override"
 SPDX-FileCopyrightText = "NOASSERTION"
 SPDX-License-Identifier = "MIT AND ISC AND BSD-3-Clause AND Apache-2.0"
+
+[[annotations]]
+path = ["site/constellation/kling-trial-v1.mp4"]
+precedence = "override"
+SPDX-FileCopyrightText = "NOASSERTION"
+SPDX-License-Identifier = "LicenseRef-ResoArc-Brand-Art"
