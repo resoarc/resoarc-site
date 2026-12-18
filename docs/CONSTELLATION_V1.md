@@ -1,0 +1,14 @@
+<!-- SPDX-FileCopyrightText: 2026 ResoArc
+     SPDX-License-Identifier: MIT -->
+# ResoArc CONSTELLATION v1
+
+- Canonical entrypoint: existing official home `/` → `/constellation/`. No QR URL or NFC ID changes. Legacy ONE STORY application and D1 records remain separate.
+- 36 curated bilingual values; 9 random nonduplicate candidates; choose exactly 3. Order is canonical (not three personality scores). The URL fragment is #v1.<3 two-digit base36 indices>.<128-bit random hex>. No server-side storage, query parameter, cookie, personal details, D1 writes or generation provider calls. Links can be shared voluntarily; recipients can decode selected words. Normal static-host request logs are not controlled by this client.
+- The same fragment reconstructs the same v1 scene geometry and words; rendering differences are possible across devices. Keep the v1 assets and value ordering indefinitely to preserve backwards compatibility. Future changes use a separate version, not a v1 reorder.
+- 10-second canvas composition: shared first Kling trial clipped at the sides as ambient motion, deterministic individual constellation, selected word overlays and Open Source / ResoArc finish. If video cannot play, static/animated star layer remains. Optional browser MediaRecorder exports MP4 or WebM when supported; no upload. Reduced-motion setting stops autoplay.
+- Original Kling preview media SHA256: 9f97cdcf7459b319a0ae5a706b32dbfb9f0ab007e8401540062053ee954bc6f7, 4,071,627 bytes. It is a reused generated brand asset; not represented as an independently generated clip per visitor or MIT media. Do not replace this filename in place.
+- Static media caching specified in _headers (immutable shared asset). No generated-media cache/storage service or paid API credential in this implementation. No claim of zero hosting/platform costs beyond existing service; no additional generation charges initiated.
+- ResoArc products/source and existing Iris public concierge links. Iris is a separate voluntary navigation; no fragment or selected words forwarded and no paid consultation started. Existing Iris usage/budget gates apply after navigation.
+- This experience intentionally does not publish visitor choices or add them to the legacy shared constellation. A shared public gallery would require separate consent/moderation design.
+- Browser verification: tests/constellation_browser.py (localhost Chrome mobile 390 and desktop 1440); tests/constellation_core.test.mjs. Release gate: scripts/verify_site.py, scripts/verify_live_route_preservation.py, existing test suite. Physical iOS/Android testing and actual production release smoke tests remain separate.
+- Public assets must not contain operator identity, private repository paths, tokens or raw review logs. Follow DEPLOYMENT.md and publication approval gates.
