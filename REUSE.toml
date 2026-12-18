@@ -1247,3 +1247,10 @@ path = ["site/constellation/kling-trial-v1.mp4"]
 precedence = "override"
 SPDX-FileCopyrightText = "NOASSERTION"
 SPDX-License-Identifier = "LicenseRef-ResoArc-Brand-Art"
+
+# Explicit metadata for the entrance HTML, matching its embedded SPDX header.
+[[annotations]]
+path = ["site/constellation/index.html"]
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 ResoArc"
+SPDX-License-Identifier = "MIT"
