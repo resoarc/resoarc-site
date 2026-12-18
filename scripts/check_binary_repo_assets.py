@@ -12,6 +12,7 @@ ROOT=Path(__file__).resolve().parents[1]
 HISTORICAL=ROOT/"docs/compliance/BINARY_ASSET_REVIEW_20261106.json"
 ACTIVE=ROOT/"docs/compliance/ACTIVE_PAGES_BINARY_INVENTORY_20261109.json"
 BADGE_ASSETS=ROOT/"docs/compliance/CREDLY_BADGE_ASSETS_20261122.json"
+CONSTELLATION_MEDIA=ROOT/"docs/compliance/CONSTELLATION_MEDIA_20261218.json"
 PROHIBITED={".exe",".dll",".iso",".jar",".class",".wasm",
             ".o",".a",".so",".dylib",".app",".bin",".rom",".pyc"}
 SIGNATURE_MEMBERS={"contents.zip","PUBKEY","SIGNATURE"}
@@ -24,6 +25,19 @@ def kind(data:bytes)->str|None:
  if data.startswith(b"wOF2"):return "woff2"
  if data.startswith(b"PK\x03\x04"):return "zip"
  return None
+def validate_constellation_video(blob:bytes,record:dict)->None:
+ if len(blob)!=record["size"] or sha(blob)!=record["sha256"]:
+  raise ValueError("generated video bytes changed")
+ boxes=[]; i=0
+ while i<len(blob):
+  if len(blob)-i<8:raise ValueError("truncated MP4 box")
+  size=int.from_bytes(blob[i:i+4],"big")
+  if size<8 or i+size>len(blob):raise ValueError("invalid MP4 box extent")
+  boxes.append(blob[i+4:i+8].decode("ascii"));i+=size
+ if boxes!=record["topLevelBoxes"] or boxes[0]!="ftyp" or "moov" not in boxes or "mdat" not in boxes:
+  raise ValueError("MP4 structure mismatch")
+ if record.get("type")!="mp4" or record.get("reuseLicenseExpressions")!=["LicenseRef-ResoArc-Brand-Art"] or record.get("legalApprovalNotInferred") is not True or not record.get("source"):
+  raise ValueError("missing provenance or legal boundary")
 def validate_archive(blob:bytes,record:dict)->None:
  with zipfile.ZipFile(io.BytesIO(blob)) as z:
   if z.testzip() is not None:raise ValueError("ZIP CRC error")
@@ -61,6 +75,10 @@ def audit()->list[str]:
  active=json.loads(ACTIVE.read_text(encoding="utf8"))
  badge_inventory=json.loads(BADGE_ASSETS.read_text(encoding="utf8"))
  badges={x["path"]:x for x in badge_inventory["assets"]}
+ video_inventory=json.loads(CONSTELLATION_MEDIA.read_text(encoding="utf8"))
+ videos={x["path"]:x for x in video_inventory["assets"]}
+ if set(videos)!={"site/constellation/kling-trial-v1.mp4"} or len(video_inventory["assets"])!=1:
+  problems.append("Constellation single reviewed media inventory changed")
  older={x["path"]:x for x in historical["assets"]}
  newer={x["path"]:x for x in active["assets"]}
  if len(older)!=34:problems.append("historical 34 reviewed assets changed")
@@ -118,9 +136,13 @@ def audit()->list[str]:
        not x.get("credentialVerificationUrl","").startswith("https://www.credly.com/badges/")):
     problems.append("Credly credential source and legal claim boundaries missing "+rel)
    continue
+  if rel in videos:
+   try:validate_constellation_video(data,videos[rel])
+   except (ValueError,KeyError,UnicodeError) as e:problems.append("Constellation media verification failed "+rel+": "+str(e))
+   continue
   if typ is not None or b"\x00" in data[:4096]:
    problems.append("unreviewed binary source file "+rel)
- missing=(set(older)|set(newer)|set(badges))-set(tracked)
+ missing=(set(older)|set(newer)|set(badges)|set(videos))-set(tracked)
  if missing:problems.append("missing pinned reviewed files "+", ".join(sorted(missing)[:10]))
  if sum(x["type"]=="zip" for x in newer.values())!=53:
   problems.append("active published ZIP list changed without provenance")
@@ -130,6 +152,6 @@ if __name__=="__main__":
  except Exception as exc:
   issues=["auditor exception "+type(exc).__name__+": "+str(exc)]
  for issue in issues:print("FAIL:",issue,file=sys.stderr)
- print("Immutable binary verification: 34 historical reviewed assets + 88 active site distributions + 2 reviewed Credly badge PNGs; issues",len(issues))
+ print("Immutable binary verification: 34 historical reviewed assets + 88 active site distributions + 2 reviewed Credly badge PNGs + 1 reviewed Constellation MP4; issues",len(issues))
  print("This is byte/format/signature/declared-license evidence, NOT legal rights conformance.")
  raise SystemExit(1 if issues else 0)
