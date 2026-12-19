@@ -1,0 +1,17 @@
+{
+  "client_id": "https://resoarc.com/.well-known/mr-mcp-client.json",
+  "client_name": "Mole Remote MCP Client",
+  "client_uri": "https://resoarc.com/",
+  "redirect_uris": [
+    "http://127.0.0.1:18791/callback"
+  ],
+  "grant_types": [
+    "authorization_code",
+    "refresh_token"
+  ],
+  "response_types": [
+    "code"
+  ],
+  "token_endpoint_auth_method": "none",
+  "scope": "experiences:read job_summary:read want_to_do:read tech_skill:read portfolio:read outputs:read"
+}
