@@ -28,3 +28,8 @@ site/downloads/resoarc-readonly4-* binary
 
 # Preserve release ZIP and companion documentation exactly.
 site/downloads/resoarc-tabs-v1.0.0-* binary
+
+# Preserve canonical bytes for modern JS modules and companion notices.
+*.mjs text eol=lf
+*.license text eol=lf
+*.webmanifest text eol=lf
