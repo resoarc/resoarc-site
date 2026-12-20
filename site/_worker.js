@@ -299,6 +299,14 @@ export default {
     if (url.pathname.startsWith("/downloads/")) return trackedDownloadRequest(request, env, ctx, url.pathname);
     if (url.pathname !== "/api/scorecard") {
       const response = await env.ASSETS.fetch(request);
+      // LexiForge uses an on-device OCR worker and WebAssembly. Only this path
+      // receives the narrowly scoped permission and CSP; all other routes are unchanged.
+      if (url.pathname.startsWith("/tools/lexiforge/")) {
+        const headers = new Headers(response.headers);
+        headers.set("Permissions-Policy", "camera=(self), microphone=(), geolocation=()");
+        headers.set("Content-Security-Policy", "default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; worker-src 'self'; connect-src 'self'; style-src 'self'; img-src 'self' data: blob:; font-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'; upgrade-insecure-requests");
+        return new Response(response.body, {status:response.status,statusText:response.statusText,headers});
+      }
       recordPrivacySafeActivity(request, response, env, ctx);
       return response;
     }
