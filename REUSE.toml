@@ -1270,7 +1270,7 @@ SPDX-FileCopyrightText = "NOASSERTION"
 SPDX-License-Identifier = "Apache-2.0"
 
 [[annotations]]
-path = ["site/tools/lexiforge/words.json", "site/tools/lexiforge/licenses/wordnet.txt"]
+path = ["site/tools/lexiforge/words-*.json", "site/tools/lexiforge/licenses/wordnet.txt"]
 precedence = "override"
 SPDX-FileCopyrightText = "NOASSERTION"
 SPDX-License-Identifier = "LicenseRef-WordNet"
