@@ -1254,3 +1254,48 @@ path = ["site/constellation/index.html"]
 precedence = "aggregate"
 SPDX-FileCopyrightText = "2026 ResoArc"
 SPDX-License-Identifier = "MIT"
+
+# LexiForge original code and redistributable third-party data.
+
+[[annotations]]
+path = ["site/tools/lexiforge/app.js", "site/tools/lexiforge/dictionary.js", "site/tools/lexiforge/recognize.js", "site/tools/lexiforge/style.css", "site/tools/lexiforge/index.html", "site/tools/lexiforge/sw.js", "site/tools/lexiforge/manifest.webmanifest", "site/tools/lexiforge/icon.svg"]
+precedence = "override"
+SPDX-FileCopyrightText = "2026 ResoArc Open Technology Project"
+SPDX-License-Identifier = "MIT"
+
+[[annotations]]
+path = ["site/tools/lexiforge/vendor/**", "site/tools/lexiforge/licenses/tessdata.txt", "site/tools/lexiforge/licenses/tesseract-core.txt", "site/tools/lexiforge/licenses/tesseract-js.txt"]
+precedence = "override"
+SPDX-FileCopyrightText = "NOASSERTION"
+SPDX-License-Identifier = "Apache-2.0"
+
+[[annotations]]
+path = ["site/tools/lexiforge/words.json", "site/tools/lexiforge/licenses/wordnet.txt"]
+precedence = "override"
+SPDX-FileCopyrightText = "NOASSERTION"
+SPDX-License-Identifier = "LicenseRef-WordNet"
+
+[[annotations]]
+path = ["site/tools/lexiforge/spelling.json", "site/tools/lexiforge/licenses/scowl.txt"]
+precedence = "override"
+SPDX-FileCopyrightText = "NOASSERTION"
+SPDX-License-Identifier = "LicenseRef-SCOWL"
+
+# Existing original core declares the same license in its source header.
+[[annotations]]
+path = ["site/constellation/constellation-core-v1.mjs"]
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 ResoArc"
+SPDX-License-Identifier = "MIT"
+
+[[annotations]]
+path = ["site/tools/lexiforge/vendor/tesseract.min.js", "site/tools/lexiforge/vendor/tesseract.min.js.LICENSE.txt"]
+precedence = "override"
+SPDX-FileCopyrightText = "NOASSERTION"
+SPDX-License-Identifier = "Apache-2.0 AND MIT"
+
+[[annotations]]
+path = ["site/tools/lexiforge/vendor/worker.min.js", "site/tools/lexiforge/vendor/worker.min.js.LICENSE.txt"]
+precedence = "override"
+SPDX-FileCopyrightText = "NOASSERTION"
+SPDX-License-Identifier = "Apache-2.0 AND MIT AND BSD-3-Clause"

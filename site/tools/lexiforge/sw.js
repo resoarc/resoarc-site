@@ -1,0 +1,5 @@
+const CACHE='lexiforge-v0.1-public';
+const FILES=['/assets/site-20261015-v10.css?v=20261018-design-v1','/assets/navigation.js','/assets/navigation.css','./','index.html','style.css','app.js','recognize.js','dictionary.js','words.json','spelling.json','manifest.webmanifest','icon.svg','vendor/tesseract.min.js','vendor/worker.min.js','vendor/tesseract-core-lstm.wasm.js','vendor/eng.traineddata.gz','licenses/wordnet.txt','licenses/scowl.txt','licenses/tesseract-js.txt','licenses/tesseract-core.txt','licenses/tessdata.txt'];
+self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(FILES.map(f=>new Request(f,{cache:'reload'})))).then(()=>self.skipWaiting())));
+self.addEventListener('activate',e=>e.waitUntil(Promise.all([self.clients.claim(),caches.keys().then(keys=>Promise.all(keys.filter(k=>k.startsWith('lexiforge-')&&k!==CACHE).map(k=>caches.delete(k))))])));
+self.addEventListener('fetch',e=>{if(e.request.method!=='GET'||new URL(e.request.url).origin!==location.origin)return;e.respondWith(caches.open(CACHE).then(c=>c.match(e.request)).then(r=>r||fetch(e.request)))});

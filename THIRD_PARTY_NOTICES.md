@@ -17,3 +17,9 @@ MIT Licenseの適用範囲を誤認しないための一覧です。
 ResoArcが権利を持つ公開物はMIT、Noto Serif JPのサブセットはOFL-1.1、Unsplash由来の写真は独自識別子 `LicenseRef-Unsplash` で区別します。
 写真については原著作者の権利を尊重し、ResoArcが著作権を主張するものではありません。
 **REUSE準拠はライセンス情報の明示に関する確認であり、すべての権利・安全性の第三者保証ではありません。**
+
+## LexiForge (web)
+- Princeton WordNet 3.0 (wordnet-db 3.1.14): extracted English headwords and glosses; see `site/tools/lexiforge/licenses/wordnet.txt`.
+- SCOWL (dictionary-en 4.0.0): extracted spelling list; see `site/tools/lexiforge/licenses/scowl.txt`.
+- Tesseract.js 6.0.1 and Tesseract.js Core 6.1.2, Apache-2.0. Bundled dependency notices (MIT and BSD-3-Clause) are retained in the vendor directory, with license texts in LICENSES/.
+- English OCR language asset from @tesseract.js-data/eng 1.0.0 (4.0.0_best_int), derived from Tesseract traineddata, Apache-2.0.

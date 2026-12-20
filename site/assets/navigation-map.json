@@ -451,6 +451,11 @@
       "parent": "/products/",
       "visible": false
     },
+    "/tools/lexiforge/": {
+      "title": "語源カード単語判定LexiForge",
+      "parent": "/products/web/",
+      "visible": true
+    },
     "/tools/qaiuick-budget/": {
       "title": "小さな家計簿",
       "parent": "/products/",
