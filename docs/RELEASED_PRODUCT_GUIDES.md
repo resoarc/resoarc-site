@@ -80,3 +80,7 @@ These links are listed to ensure no source/QA release loses its corresponding pr
 **Limitations:** Publication of this map does not prove every individual user's receipt of notices, nor that every experimental capability is supported. This is a source/release documentation index; review actual product-specific pages before release.
 
 qAIUIck SQLite local backend is included ONLY in the v0.6 source ZIP; see [local data guide](QAIUICK_SQLITE.md). It does not run on public static pages.
+
+## LexiForge: photo-based etymology checker (experimental v0.1)
+
+Open [LexiForge](../site/tools/lexiforge/index.html). Arrange one blue prefix card, one red root card, and one green suffix card side-by-side. Tap the camera input to take a photo, or the separate file input to select a saved image. Confirm or correct the recognized fragments, then check dictionary membership. Missing entries do not prove that the word does not exist. Photos stay in the browser. Japanese glosses cover a small supplemental vocabulary; English definitions are available for WordNet entries. Await the offline-ready indicator before disconnecting. Camera availability depends on the device/browser; iOS and Android physical-device validation remains pending.

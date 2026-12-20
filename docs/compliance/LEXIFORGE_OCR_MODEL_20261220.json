@@ -1,0 +1,18 @@
+{
+  "reviewScope": "Exact upstream package member compressed and decompressed byte/format provenance; no independent legal approval inferred.",
+  "assets": [
+    {
+      "path": "site/tools/lexiforge/vendor/eng.traineddata.gz",
+      "type": "tesseract-traineddata-gzip",
+      "size": 2952873,
+      "sha256": "45b4cb346724ac1774f1c36f42f182b887bcdb28ebe63e6fff90ac41f3fcff91",
+      "uncompressedSize": 5199098,
+      "uncompressedSHA256": "5dc5d8d640a212c9d6184921ba103b186f50e0fed9ee716c53e6b312b400d747",
+      "source": "npm:@tesseract.js-data/eng@1.0.0/4.0.0_best_int/eng.traineddata.gz",
+      "reuseLicenseExpressions": [
+        "Apache-2.0"
+      ],
+      "legalApprovalNotInferred": true
+    }
+  ]
+}

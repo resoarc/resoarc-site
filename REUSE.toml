@@ -1299,3 +1299,9 @@ path = ["site/tools/lexiforge/vendor/worker.min.js", "site/tools/lexiforge/vendo
 precedence = "override"
 SPDX-FileCopyrightText = "NOASSERTION"
 SPDX-License-Identifier = "Apache-2.0 AND MIT AND BSD-3-Clause"
+
+[[annotations]]
+path = ["docs/compliance/LEXIFORGE_OCR_MODEL_20261220.json"]
+precedence = "override"
+SPDX-FileCopyrightText = "2026 ResoArc Open Technology Project"
+SPDX-License-Identifier = "MIT"
