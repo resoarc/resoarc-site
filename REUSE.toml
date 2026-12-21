@@ -1305,3 +1305,24 @@ path = ["docs/compliance/LEXIFORGE_OCR_MODEL_20261220.json"]
 precedence = "override"
 SPDX-FileCopyrightText = "2026 ResoArc Open Technology Project"
 SPDX-License-Identifier = "MIT"
+
+
+[[annotations]]
+path = ["site/tools/lexiforge-root-lab/index.html", "site/tools/lexiforge-root-lab/lab-v3.css", "site/tools/lexiforge-root-lab/lab-v3.js"]
+SPDX-FileCopyrightText = "2026 ResoArc Open Technology Project"
+SPDX-License-Identifier = "MIT"
+
+[[annotations]]
+path = ["site/tools/lexiforge-root-lab/dictionary-index.txt"]
+SPDX-FileCopyrightText = ["Princeton University and WordNet contributors", "SCOWL contributors"]
+SPDX-License-Identifier = "LicenseRef-WordNet AND LicenseRef-SCOWL"
+
+[[annotations]]
+path = ["site/tools/lexiforge-root-lab/licenses/wordnet.txt"]
+SPDX-FileCopyrightText = "Princeton University and WordNet contributors"
+SPDX-License-Identifier = "LicenseRef-WordNet"
+
+[[annotations]]
+path = ["site/tools/lexiforge-root-lab/licenses/scowl.txt"]
+SPDX-FileCopyrightText = "SCOWL contributors"
+SPDX-License-Identifier = "LicenseRef-SCOWL"

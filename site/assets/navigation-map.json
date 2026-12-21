@@ -456,6 +456,11 @@
       "parent": "/products/web/",
       "visible": true
     },
+    "/tools/lexiforge-root-lab/": {
+      "title": "語根ラボ",
+      "parent": "/products/",
+      "visible": false
+    },
     "/tools/qaiuick-budget/": {
       "title": "小さな家計簿",
       "parent": "/products/",
