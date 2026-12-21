@@ -84,3 +84,10 @@ qAIUIck SQLite local backend is included ONLY in the v0.6 source ZIP; see [local
 ## LexiForge: photo-based etymology checker (experimental v0.1)
 
 Open [LexiForge](../site/tools/lexiforge/index.html). Arrange one blue prefix card, one red root card, and one green suffix card side-by-side. Tap the camera input to take a photo, or the separate file input to select a saved image. Confirm or correct the recognized fragments, then check dictionary membership. Missing entries do not prove that the word does not exist. Photos stay in the browser. Japanese glosses cover a small supplemental vocabulary; English definitions are available for WordNet entries. Await the offline-ready indicator before disconnecting. Camera availability depends on the device/browser; iOS and Android physical-device validation remains pending.
+
+### LexiForge 語根ラボ（仮置き）
+
+- 実装: `site/tools/lexiforge-root-lab/index.html`。公式サイトのメニュー・サイトマップには掲載しません。
+- 接頭辞・語根・接尾辞のドラムを回して「判定」を選びます。「自由に組む」では任意の組み合わせを試せます。
+- 「自分の語根を追加」で英字の語根と任意の意味を登録できます。保存先は使用中のブラウザのみです。
+- 辞書の綴り一致と歴史的な語源は別です。接続形状はヒントであり、語源の正しさを保証しません。
