@@ -1142,7 +1142,21 @@
       "containsSignedKintonePayload": false,
       "evidence": "ResoArc Sheet v1.0.0 release-prep commit c5a4cfa, 61/61 Windows and Ubuntu CI, 12/12 3-browser 4-save-mode QA, user GUI no-repair confirmation for XLSX, per-entry SHA256SUMS.json, owner conditional exception dated 2026-11-20",
       "originalArchiveSource": "ResoArc Sheet v1.0.0 staged artifacts, SHA256 verified 2026-11-20, locally produced unsigned ZIP; no application code signature asserted"
+    },
+    {
+      "path": "site/downloads/resoarc-endpoint-safety-0.3.0.zip",
+      "sha256": "306c0a3bbcd6adcf495e3110b63ee851c04317ea41d958c897434a05fb4d97b2",
+      "size": 14084,
+      "type": "zip",
+      "reuseLicenseExpressions": [
+        "MIT"
+      ],
+      "reviewScope": "format-hash-distribution-technical-only",
+      "legalApprovalNotInferred": true,
+      "zipEntryCount": 7,
+      "containsSignedKintonePayload": false,
+      "source": "2026-10-26 published ResoArc Endpoint Safety v0.3.0 original source ZIP; historical release commit 6203058fe348ee5995db3ac594c54df0b3629ff4; original SHA reverified 2026-12-23; no new executable distribution"
     }
   ],
-  "technicalChangeNote": "Appended two exact-byte pinned reuse-reset v1.0.2 candidate ZIPs; existing 84 binary assets unchanged. | 2026-11-20: appended exactly two ResoArc Sheet v1.0.0 verified archives; prior 86 records unchanged. Nontext provenance only; not rights/legal certification."
+  "technicalChangeNote": "Appended two exact-byte pinned reuse-reset v1.0.2 candidate ZIPs; existing 84 binary assets unchanged. | 2026-11-20: appended exactly two ResoArc Sheet v1.0.0 verified archives; prior 86 records unchanged. Nontext provenance only; not rights/legal certification. | 2026-12-23: append one exact-byte restored previously published Endpoint Safety v0.3.0 source ZIP; prior 88 entries unchanged; MIT license included; no v0.4 QA artifacts."
 }
