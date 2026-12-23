@@ -259,7 +259,7 @@
     "/security/rdp-safety/": {
       "title": "ResoArc Endpoint Safety",
       "parent": "/security/",
-      "visible": false
+      "visible": true
     },
     "/security/weather/": {
       "title": "SWWW",
