@@ -100,7 +100,7 @@ def audit()->list[str]:
  newer={x["path"]:x for x in active["assets"]}
  if len(older)!=34:problems.append("historical 34 reviewed assets changed")
  # The original beta archives and v1.0.0 archives were individually hash- and ZIP-verified.
- if len(newer)!=88:problems.append("active distribution inventory count drifted")
+ if len(newer)!=89:problems.append("active distribution inventory count drifted")
  if len(set(older)&set(newer)):problems.append("overlapping immutable inventories")
  expected_badges={
   "site/assets/recognition/credly-advocate-20261122.png",
@@ -165,7 +165,7 @@ def audit()->list[str]:
    problems.append("unreviewed binary source file "+rel)
  missing=(set(older)|set(newer)|set(badges)|set(videos)|set(models))-set(tracked)
  if missing:problems.append("missing pinned reviewed files "+", ".join(sorted(missing)[:10]))
- if sum(x["type"]=="zip" for x in newer.values())!=53:
+ if sum(x["type"]=="zip" for x in newer.values())!=54:
   problems.append("active published ZIP list changed without provenance")
  return problems
 if __name__=="__main__":
@@ -173,6 +173,6 @@ if __name__=="__main__":
  except Exception as exc:
   issues=["auditor exception "+type(exc).__name__+": "+str(exc)]
  for issue in issues:print("FAIL:",issue,file=sys.stderr)
- print("Immutable binary verification: 34 historical reviewed assets + 88 active site distributions + 2 reviewed Credly badge PNGs + 1 reviewed Constellation MP4 + 1 reviewed LexiForge OCR model; issues",len(issues))
+ print("Immutable binary verification: 34 historical reviewed assets + 89 active site distributions + 2 reviewed Credly badge PNGs + 1 reviewed Constellation MP4 + 1 reviewed LexiForge OCR model; issues",len(issues))
  print("This is byte/format/signature/declared-license evidence, NOT legal rights conformance.")
  raise SystemExit(1 if issues else 0)
