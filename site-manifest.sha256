@@ -237,6 +237,8 @@ b9a0d7db277e8efba835c7fb8914b22d6ee13274fc41db0d5c9e52fbd2c03401  site/downloads
 234ec6d8917c25bd793f19b5d38e64a5dab6c12281dea184de18a665d956a1f6  site/downloads/resoarc-csv-export-mobile-v0.1.5-rc10-20261019.zip
 b2d74dcb6467d44015ba3364eb8f904916d44449ce8a21cba164c5318bbd2e87  site/downloads/resoarc-date-calculator-signed-qa.zip
 251fcb2bdcb7a7d848a41ff705cc6f86b2c370a1c60fa3413e0468bd848a38d4  site/downloads/resoarc-date-calculator-v0.1.0-alpha-source.zip
+306c0a3bbcd6adcf495e3110b63ee851c04317ea41d958c897434a05fb4d97b2  site/downloads/resoarc-endpoint-safety-0.3.0.zip
+dd89ef6db006a6ffe66c7d1e541205ab0634abbab2a5896d1b0166778c74ff1a  site/downloads/resoarc-endpoint-safety-0.3.0.zip.license
 5c49a688ca878a47d30d1e37d8e3b8ea61bb728d85d16167a5458f3aae8b1db4  site/downloads/resoarc-field-help-mobile-v0.1.3-rc-20261018.zip
 391568b0381fb99ce07a34f30d68505688fdf7684a2db8196dc59d4201ac5baf  site/downloads/resoarc-grid-editor-signed-qa.zip
 fb806021a2947dea7ef821a5d8751455445f80fcd9e0d49ce070e7d6d5f95604  site/downloads/resoarc-grid-editor-v0.1.0-alpha-source.zip
@@ -368,7 +370,7 @@ a4331cf91324ed7316f836c99819ec5386678615a02f9efdc141a9a02d23391d  site/releases/
 913218d98a5aeb23d497930ca91fbf2aec3a56c34eaf5103d417b2dd65c9cdb6  site/robots.txt
 1fc3b3b380ba84cf30a268308db217d98662898e9b5cc15a39173ad3c2589ffc  site/security/advisories/php-20261021/index.html
 78cfa2d4047b9a78e8e7fd2353c24ae39376875cf6fe1f9b9f67baca0c2b5c71  site/security/index.html
-19d6cab46e0946170ddbda8f20bb590f49082392120407e7c2696f72c467b809  site/security/rdp-safety/index.html
+7929bf1aa24136eeea3c36b729b64206939fb7dd1ca7b6d36fd9462d43a6f693  site/security/rdp-safety/index.html
 6767772cdc07e5ab33341cd0fa3a6cf419a3c69783dff811736d5fafa94de603  site/security/weather/index.html
 fafc07d9e26aa9648ced5ac2c6bd728929db568f9100faf33ab122d6fa02619d  site/security/weather/newspaper/action/index.html
 0b50abfcadc50766c6a5289cdabd83021393957054bccb70214fed4fd717adcf  site/security/weather/newspaper/all/index.html

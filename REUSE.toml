@@ -1332,3 +1332,9 @@ path = "site/security/rdp-safety/index.html"
 precedence = "aggregate"
 SPDX-FileCopyrightText = "2026 ResoArc Open Technology Project"
 SPDX-License-Identifier = "MIT"
+
+[[annotations]]
+path = ["site/downloads/resoarc-endpoint-safety-0.3.0.zip", "site/downloads/resoarc-endpoint-safety-0.3.0.zip.license"]
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 ResoArc Open Technology Project"
+SPDX-License-Identifier = "MIT"
