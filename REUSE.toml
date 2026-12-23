@@ -1326,3 +1326,9 @@ SPDX-License-Identifier = "LicenseRef-WordNet"
 path = ["site/tools/lexiforge-root-lab/licenses/scowl.txt"]
 SPDX-FileCopyrightText = "SCOWL contributors"
 SPDX-License-Identifier = "LicenseRef-SCOWL"
+
+[[annotations]]
+path = "site/security/rdp-safety/index.html"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 ResoArc Open Technology Project"
+SPDX-License-Identifier = "MIT"
